@@ -18,7 +18,7 @@ training:
 
 data:
   image_size: 448
-  root_dir: 'path/to/dataset/root'
+  root_dir: '/mmfs1/projects/armstrong.aboah/Pavement-distress-segmentation/Public-Datasets'
   dataset_name: 'DeepCrack'
   num_workers: 4
   mask_ext: '.png'

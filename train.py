@@ -336,10 +336,6 @@ def main():
     print(f"Current working directory: {os.getcwd()}")
     print(f"Config file path: {os.path.abspath('config.yaml')}")
     
-    
-    with open(config_path, 'r') as f:
-        config = yaml.safe_load(f)
-    
     # VERIFY CONFIG VALUES
     print("="*50)
     print("CONFIG VERIFICATION:")
