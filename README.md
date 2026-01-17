@@ -3,6 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.1016/j.conbuildmat.2025.141583-blue)](https://doi.org/10.1016/j.autcon.2025.106591)
 
 Crack-Segmenter is a fully self-supervised segmentation framework for pavement crack detection. It integrates a Scale-Adaptive Embedder, Directional Attention Transformer, and Attention-Guided Fusion to capture multi-scale features, preserve linear crack continuity, and adaptively fuse representations. Trained with cross-scale consistency losses, it requires no annotations. Evaluated on ten public datasets, Crack-Segmenter outperforms thirteen supervised baselines on mIoU, Dice, XOR, and Hamming Distance, establishing a scalable annotation-free approach for automated pavement monitoring.
 
@@ -191,7 +192,32 @@ python train.py
 # Ablation study
 python train_ablation.py
 ```
+---
+## 📝 Citation
+
+If you use this code in your research, please cite our paper:
+
+```bibtex
+@article{Crack_Segmenter,
+title = {Self-supervised multi-scale transformer with Attention-Guided Fusion for efficient crack detection},
+journal = {Automation in Construction},
+volume = {181},
+pages = {106591},
+year = {2026},
+issn = {0926-5805},
+doi = {https://doi.org/10.1016/j.autcon.2025.106591},
+url = {https://www.sciencedirect.com/science/article/pii/S0926580525006314},
+author = {Blessing {Agyei Kyem} and Joshua Kofi Asamoah and Eugene Denteh and Andrews Danyo and Armstrong Aboah},
+}
+```
+
+---
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+## 🙏 Acknowledgments
+
+- [segmentation-models-pytorch](https://github.com/qubvel/segmentation_models.pytorch) for baseline implementations
